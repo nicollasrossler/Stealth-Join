@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "stealthjoin",
+  "version": "${version}",
+  "name": "Stealth Join",
+  "description": "Hides the \"joined the game\" message only for the players your admins choose.",
+  "authors": ["Vexel Studio"],
+  "contact": { "homepage": "https://discord.gg/9D8qH6JTfk" },
+  "license": "MIT",
+  "icon": "assets/stealthjoin/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.stealthjoin.StealthJoin"]
+  },
+  "mixins": ["stealthjoin.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
