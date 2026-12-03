@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="MIT"
+
+[[mods]]
+modId="stealthjoin"
+version="${version}"
+displayName="Stealth Join"
+authors="Vexel Studio"
+displayURL="https://discord.gg/9D8qH6JTfk"
+logoFile="icon.png"
+displayTest="IGNORE_SERVER_VERSION"
+description='''
+Hides the "joined the game" message only for the players your admins choose.
+Server-side only: clients do not need the mod.
+'''
+
+[[mixins]]
+config="stealthjoin.mixins.json"
+
+[[dependencies.stealthjoin]]
+modId="forge"
+mandatory=true
+versionRange="[52,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.stealthjoin]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
